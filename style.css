@@ -1,0 +1,181 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.caja {
+  max-width: 750px;
+  margin: 0 auto 20px auto;
+  background: rgba(255,255,255,0.95);
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.titulo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a3a5c;
+}
+
+.subtitulo {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+}
+
+.badge {
+  background: #e3f2fd;
+  color: #1565c0;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.seccion {
+  font-size: 11px;
+  font-weight: bold;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 6px;
+  margin: 22px 0 14px 0;
+}
+
+.fila2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.fila1 {
+  margin-bottom: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.campo label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #444;
+}
+
+.campo input,
+.campo select {
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  background: #fafafa;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border-color: #1a6bbf;
+  background: white;
+}
+
+.ayuda {
+  font-size: 11px;
+  color: #aaa;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 22px;
+}
+
+.btn-registrar {
+  background: #1a6bbf;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-registrar:hover { 
+  background: #155a9e; 
+}
+
+.btn-limpiar {
+  background: white;
+  color: #666;
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mensaje {
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-top: 14px;
+  display: none;
+}
+
+.mensaje.exito    { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
+.mensaje.error    { background: #ffebee; color: #c62828; border: 1px solid #ef9a9a; }
+.mensaje.enviando { background: #e3f2fd; color: #1565c0; border: 1px solid #90caf9; }
+
+.estado-activo {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.estado-inactivo {
+  background: #f5f5f5;
+  color: #888;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.btn-eliminar {
+  background: none;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.aviso-csv {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 12px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-top: 8px;
+  display: none;
+}

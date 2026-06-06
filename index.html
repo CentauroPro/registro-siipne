@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIIPNE - Registro de Usuarios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="caja">
+    <div class="encabezado">
+      <div>
+        <div class="titulo">🔒 SIIPNE — Registro de perfil de usuario</div>
+        <div class="subtitulo">Dirección Nacional de Investigación Técnico Científica Policial</div>
+      </div>
+      <span class="badge">Fase I</span>
+    </div>
+
+    <div class="seccion">Datos personales</div>
+
+    <div class="fila2">
+      <div class="campo">
+        <label for="campoCedula">Cédula *</label>
+        <input type="text" id="campoCedula" placeholder="0000000000" maxlength="10">
+        <span class="ayuda">10 dígitos sin guiones</span>
+      </div>
+      <div class="campo">
+        <label for="campoUsuario">Usuario SIIPNE *</label>
+        <input type="text" id="campoUsuario" placeholder="rgcp172184150">
+        <span class="ayuda">Ej: rgcp172184150</span>
+      </div>
+    </div>
+
+    <div class="fila1">
+      <div class="campo">
+        <label for="campoNombre">Nombre completo *</label>
+        <input type="text" id="campoNombre" placeholder="Apellidos y nombres completos">
+      </div>
+    </div>
+
+    <div class="fila1">
+      <div class="campo">
+        <label for="campoEmail">E-mail *</label>
+        <input type="email" id="campoEmail" placeholder="usuario@policia.gob.ec">
+      </div>
+    </div>
+
+    <div class="seccion">Ubicación territorial</div>
+
+    <div class="fila2">
+      <div class="campo">
+        <label for="campoZona">Zona</label>
+        <select id="campoZona" onchange="cargarSubzonas()">
+          <option value="">— Seleccionar zona —</option>
+          <option value="Z1">Zona 1 — Norte (Imbabura, Carchi, Esmeraldas, Sucumbíos)</option>
+          <option value="Z2">Zona 2 — Centro Norte (Pichincha, Napo, Orellana)</option>
+          <option value="Z3">Zona 3 — Centro (Cotopaxi, Tungurahua, Chimborazo, Pastaza)</option>
+          <option value="Z4">Zona 4 — Pacífico (Manabí, Santo Domingo)</option>
+          <option value="Z5">Zona 5 — Litoral (Guayas, Los Ríos, Bolívar, Santa Elena, Galápagos)</option>
+          <option value="Z6">Zona 6 — Austro (Azuay, Cañar, Morona Santiago)</option>
+          <option value="Z7">Zona 7 — Sur (El Oro, Loja, Zamora Chinchipe)</option>
+          <option value="Z8">Zona 8 — Guayaquil</option>
+          <option value="Z9">Zona 9 — Quito Metropolitano</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="campoSubzona">Subzona / Distrito</label>
+        <select id="campoSubzona">
+          <option value="">— Seleccionar subzona —</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="seccion">Unidad y acceso al sistema</div>
+
+    <div class="fila2">
+      <div class="campo">
+        <label for="campoUnidad">Unidad *</label>
+        <select id="campoUnidad">
+          <option value="">— Seleccionar unidad —</option>
+          <option value="Accidentología Vial">Accidentología Vial</option>
+          <option value="Criminalística">Criminalística</option>
+          <option value="Medicina Legal">Medicina Legal</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="campoEstado">Estado de acceso *</label>
+        <select id="campoEstado">
+          <option value="Activo">Activo</option>
+          <option value="Inactivo">Inactivo</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mensaje" id="mensajeRespuesta"></div>
+
+    <div class="botones">
+      <button class="btn-limpiar" onclick="limpiarFormulario()">↺ Limpiar</button>
+      <button class="btn-registrar" onclick="registrarUsuario()">💾 Registrar usuario</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
