@@ -1,9 +1,15 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f0f4f8;
+  background-image: url("fondo.png");
   min-height: 100vh;
   margin: 0;
   padding: 20px;
+  
+  /* ====== ATRIBUTOS DE CONTROL PARA EL FONDO ====== */
+  background-size: cover;        /* Fuerza a la imagen a cubrir toda la pantalla sin deformarse */
+  background-position: center;   /* Centra la imagen tanto vertical como horizontalmente */
+  background-repeat: no-repeat;  /* Evita que la imagen se duplique si la pantalla es muy grande */
+  background-attachment: fixed;  /* Mantiene el fondo estático si el formulario requiere scroll */
 }
 
 .caja {
